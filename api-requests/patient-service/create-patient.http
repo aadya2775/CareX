@@ -1,0 +1,12 @@
+### POST Request for create patient
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "name": "Shubham Test with kafa",
+  "email": "shubham.kafa_account123@gmail.com",
+  "address": "129 main street",
+  "dateOfBirth": "2005-01-26",
+  "registeredDate": "2025-12-17"
+}
+###
